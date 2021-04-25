@@ -1,1 +1,1 @@
-Sie erreichen das Administrations Tool unter dem URL-Pfad "/admin". Die wichtigste Funktion dieses Tools ist, neue Seiten hinzufügen und deren Inhalt beaerbeiten. 
+You can reach the administration tool under the URL path "/admin". The main function of this tool is to add new pages and edit their content. 
